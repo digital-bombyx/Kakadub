@@ -1,0 +1,58 @@
+const en = {
+  translate: 'Voice-over',
+  stop: 'Turn off',
+  preparing: 'Preparing…',
+  downloading: 'Downloading',
+  menu: 'Settings',
+  language: 'Translate to',
+  voice: 'Voice',
+  dubVolume: 'Voice-over volume',
+  originalVolume: 'Original volume',
+  auto: 'Always translate foreign videos',
+  license: 'Voice licence',
+  restricted: 'non-commercial or unclear terms',
+  none: 'No captions in this video',
+  same: 'Already in your language',
+  live: 'Live streams are not supported',
+  blocked: 'YouTube did not provide captions',
+  pair: 'This language is not supported',
+  network: 'Model download failed',
+  engine: 'The voice engine failed',
+  popupHint: 'Open a YouTube video and press the button at the top of the player.',
+  popupPrivacy: 'Translation and speech run on this device. Only the models are downloaded, from Mozilla and Hugging Face.',
+  storage: 'Downloaded models',
+  clear: 'Delete models',
+  mb: 'MB',
+};
+const ru: typeof en = {
+  translate: 'Озвучить',
+  stop: 'Выключить',
+  preparing: 'Готовлю…',
+  downloading: 'Загрузка',
+  menu: 'Настройки',
+  language: 'Переводить на',
+  voice: 'Голос',
+  dubVolume: 'Громкость озвучки',
+  originalVolume: 'Громкость оригинала',
+  auto: 'Всегда озвучивать иностранные видео',
+  license: 'Лицензия голоса',
+  restricted: 'некоммерческая или с неясными условиями',
+  none: 'У видео нет субтитров',
+  same: 'Видео уже на вашем языке',
+  live: 'Трансляции не поддерживаются',
+  blocked: 'YouTube не отдал субтитры',
+  pair: 'Этот язык не поддерживается',
+  network: 'Не удалось скачать модель',
+  engine: 'Сбой движка озвучки',
+  popupHint: 'Откройте видео на YouTube и нажмите кнопку вверху плеера.',
+  popupPrivacy: 'Перевод и озвучка работают на этом устройстве. Скачиваются только модели: с серверов Mozilla и Hugging Face.',
+  storage: 'Скачанные модели',
+  clear: 'Удалить модели',
+  mb: 'МБ',
+};
+
+/** To add a language, copy `en`, translate it and list it here. */
+const locales: Record<string, typeof en> = { en, ru };
+
+export type Phrase = keyof typeof en;
+export const t = (key: Phrase): string => (locales[navigator.language.split('-')[0]!] ?? en)[key];

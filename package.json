@@ -1,0 +1,30 @@
+{
+  "name": "kakadub",
+  "version": "0.1.0",
+  "description": "Private voice-over translation for YouTube. Everything runs on your device.",
+  "type": "module",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "compile": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "voices": "node scripts/voices.mjs",
+    "postinstall": "node scripts/vendor.mjs && wxt prepare"
+  },
+  "dependencies": {
+    "@browsermt/bergamot-translator": "0.4.9",
+    "espeak-ng": "1.0.2",
+    "fzstd": "^0.1.1",
+    "onnxruntime-web": "1.31.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "wxt": "^0.20.27"
+  }
+}
