@@ -19,6 +19,10 @@ No cloud. No account. No Yandex.
 
 </div>
 
+> [!IMPORTANT]
+> **Firefox:** the add-on has been submitted to addons.mozilla.org and is waiting for review.
+> Until it is approved, it can only be installed [temporarily](#firefox), from the [release](https://github.com/digital-bombyx/Kakadub/releases) archive.
+
 ---
 
 Open a video in a language you do not speak, press one button, and a voice reads the translation over
@@ -55,15 +59,17 @@ what you watch to a third party.
 
 ### Chrome, Edge and other Chromium browsers
 
-1. [Build the extension](#development), or unpack `kakadub-*-chrome.zip` if a release offers one.
+1. Download `kakadub-*-chrome.zip` from [Releases](https://github.com/digital-bombyx/Kakadub/releases) and unpack it into a folder you will keep.
 2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Press **Load unpacked** and choose the folder that contains `manifest.json`.
+3. Press **Load unpacked** and choose that folder.
 
 ### Firefox
 
-1. Build with `npm run build:firefox`.
+1. Download `kakadub-*-firefox.zip` from [Releases](https://github.com/digital-bombyx/Kakadub/releases). There is no need to unpack it.
 2. Open `about:debugging#/runtime/this-firefox`.
-3. Press **Load Temporary Add-on** and choose `.output/firefox-mv2/manifest.json`. It stays until Firefox restarts.
+3. Press **Load Temporary Add-on** and choose the archive.
+
+The archive is not signed by Mozilla yet, so Firefox removes the add-on when it restarts.
 
 ## Usage
 
