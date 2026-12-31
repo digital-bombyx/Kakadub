@@ -65,10 +65,6 @@
 2. Откройте `about:debugging#/runtime/this-firefox`.
 3. Нажмите **Загрузить временное дополнение** и выберите `.output/firefox-mv2/manifest.json`. Оно проработает до перезапуска Firefox.
 
-> [!NOTE]
-> Сборка для Firefox проходит проверку линтером Mozilla, но в работе пока проверена мало.
-> Если что-то не так, [напишите](https://github.com/digital-bombyx/Kakadub/issues).
-
 ## Использование
 
 1. Откройте видео на YouTube и нажмите кнопку вверху плеера.

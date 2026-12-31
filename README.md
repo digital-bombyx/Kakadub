@@ -65,10 +65,6 @@ what you watch to a third party.
 2. Open `about:debugging#/runtime/this-firefox`.
 3. Press **Load Temporary Add-on** and choose `.output/firefox-mv2/manifest.json`. It stays until Firefox restarts.
 
-> [!NOTE]
-> The Firefox build passes Mozilla's linter but has had little testing so far.
-> Please [report](https://github.com/digital-bombyx/Kakadub/issues) what you find.
-
 ## Usage
 
 1. Open a video on YouTube and press the button at the top of the player.
